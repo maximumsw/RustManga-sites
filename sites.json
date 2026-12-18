@@ -1,0 +1,171 @@
+{
+ "name": "RustManga",
+ "sites": [
+  {
+   "name": "Akaza Scans",
+   "lang": "en",
+   "url": "https://akazascans.org",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Arena Scans",
+   "lang": "en",
+   "url": "https://arenascan.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Asmodeus Scans",
+   "lang": "en",
+   "url": "https://asmotoon.com",
+   "engine": "keyoapp"
+  },
+  {
+   "name": "Aster Scans",
+   "lang": "en",
+   "url": "https://asterscans.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Eva Scans",
+   "lang": "en",
+   "url": "https://evascans.net",
+   "engine": "mangathemesia",
+   "path": "series"
+  },
+  {
+   "name": "GakaMangas",
+   "lang": "en",
+   "url": "https://gakamangas.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Genz Toons",
+   "lang": "en",
+   "url": "https://genztoons.net",
+   "engine": "keyoapp"
+  },
+  {
+   "name": "Hunlight Comics",
+   "lang": "en",
+   "url": "https://hunlightcomics.com",
+   "engine": "madara"
+  },
+  {
+   "name": "King of Shojo",
+   "lang": "en",
+   "url": "https://kingofshojo.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "KokoMangas",
+   "lang": "en",
+   "url": "https://kokomangas.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Lovesjane Scans",
+   "lang": "en",
+   "url": "https://lovesjane.site",
+   "engine": "madara"
+  },
+  {
+   "name": "Madara Scans",
+   "lang": "en",
+   "url": "https://madarascans.net",
+   "engine": "mangathemesia",
+   "path": "series"
+  },
+  {
+   "name": "Manga Eclipse",
+   "lang": "en",
+   "url": "https://mangaeclipse.com",
+   "engine": "madara"
+  },
+  {
+   "name": "MangaRead.org",
+   "lang": "en",
+   "url": "https://www.mangaread.org",
+   "engine": "madara"
+  },
+  {
+   "name": "Mangasushi",
+   "lang": "en",
+   "url": "https://mangasushi.org",
+   "engine": "madara"
+  },
+  {
+   "name": "Manhuanext",
+   "lang": "en",
+   "url": "https://manhuanext.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Orion Scans",
+   "lang": "en",
+   "url": "https://orion-scans.com",
+   "engine": "iken"
+  },
+  {
+   "name": "Rackus",
+   "lang": "en",
+   "url": "https://rackusreads.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "RokariComics",
+   "lang": "en",
+   "url": "https://rokaricomics.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Sana Scans",
+   "lang": "en",
+   "url": "https://sanascans.com",
+   "engine": "iken"
+  },
+  {
+   "name": "Siren Scans",
+   "lang": "en",
+   "url": "https://sirenscans.net",
+   "engine": "keyoapp"
+  },
+  {
+   "name": "Sleepy Translations",
+   "lang": "en",
+   "url": "https://sleepytranslations.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Thunder Scans",
+   "lang": "en",
+   "url": "https://en-thunderscans.com",
+   "engine": "mangathemesia",
+   "path": "comics"
+  },
+  {
+   "name": "TimelessToons",
+   "lang": "en",
+   "url": "https://timelesstoons.net",
+   "engine": "keyoapp"
+  },
+  {
+   "name": "Top Manhua",
+   "lang": "en",
+   "url": "https://mangatop.org",
+   "engine": "madara"
+  },
+  {
+   "name": "TritiniaScans",
+   "lang": "en",
+   "url": "https://tritinia.org",
+   "engine": "madara"
+  },
+  {
+   "name": "Violet Scans",
+   "lang": "en",
+   "url": "https://violetmanga.com",
+   "engine": "mangathemesia",
+   "path": "comics"
+  }
+ ]
+}
