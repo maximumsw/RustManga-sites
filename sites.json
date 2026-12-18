@@ -2,6 +2,52 @@
  "name": "RustManga",
  "sites": [
   {
+   "name": "MANGA/in/UA",
+   "lang": "uk",
+   "url": "https://manga.in.ua",
+   "engine": "mangainua"
+  },
+  {
+   "name": "HoneyManga",
+   "lang": "uk",
+   "url": "https://honey-manga.com.ua",
+   "engine": "honeymanga",
+   "urls": {
+    "api": "https://data.api.honey-manga.com.ua",
+    "search": "https://search.api.honey-manga.com.ua",
+    "images": "https://hmvolumestorage.b-cdn.net/public-resources"
+   }
+  },
+  {
+   "name": "Zenko",
+   "lang": "uk",
+   "url": "https://zenko.online",
+   "engine": "zenko",
+   "urls": {
+    "api": "https://api.zenko.online",
+    "images": "https://storage.zenko.online"
+   }
+  },
+  {
+   "name": "MangaKatana",
+   "lang": "en",
+   "url": "https://mangakatana.com",
+   "engine": "mangakatana"
+  },
+  {
+   "name": "Mangatown",
+   "lang": "en",
+   "url": "https://www.mangatown.com",
+   "engine": "mangatown"
+  },
+  {
+   "name": "Weeb Central",
+   "lang": "en",
+   "url": "https://weebcentral.com",
+   "engine": "weebcentral",
+   "pause": 2
+  },
+  {
    "name": "Akaza Scans",
    "lang": "en",
    "url": "https://akazascans.org",
