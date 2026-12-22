@@ -63,7 +63,8 @@
    "name": "Asmodeus Scans",
    "lang": "en",
    "url": "https://asmotoon.com",
-   "engine": "keyoapp"
+   "engine": "keyoapp",
+   "id": 2076371496779298312
   },
   {
    "name": "Aster Scans",
@@ -106,7 +107,8 @@
    "name": "KokoMangas",
    "lang": "en",
    "url": "https://kokomangas.com",
-   "engine": "madara"
+   "engine": "madara",
+   "id": 58992897252080929
   },
   {
    "name": "Lovesjane Scans",
@@ -155,7 +157,8 @@
    "name": "Rackus",
    "lang": "en",
    "url": "https://rackusreads.com",
-   "engine": "mangathemesia"
+   "engine": "mangathemesia",
+   "id": 263040414613624318
   },
   {
    "name": "RokariComics",
@@ -211,7 +214,516 @@
    "lang": "en",
    "url": "https://violetmanga.com",
    "engine": "mangathemesia",
-   "path": "comics"
+   "path": "comics",
+   "id": 9079184529211162476
+  },
+  {
+   "name": "ReadManga",
+   "lang": "ru",
+   "url": "https://a.zazaza.me",
+   "engine": "grouple",
+   "id": 5
+  },
+  {
+   "name": "SeiManga",
+   "lang": "ru",
+   "url": "https://1.seimanga.me",
+   "engine": "grouple"
+  },
+  {
+   "name": "SelfManga",
+   "lang": "ru",
+   "url": "https://1.selfmanga.live",
+   "engine": "grouple",
+   "id": 5227602742162454547
+  },
+  {
+   "name": "Mangaworld",
+   "lang": "it",
+   "url": "https://www.mangaworld.me",
+   "engine": "mangaworld"
+  },
+  {
+   "name": "Komiku",
+   "lang": "id",
+   "url": "https://komiku.org",
+   "engine": "komiku",
+   "urls": {
+    "api": "https://api.komiku.org"
+   }
+  },
+  {
+   "name": "TruyenQQ",
+   "lang": "vi",
+   "url": "https://truyenqqko.com",
+   "engine": "truyenqq",
+   "pause": 2
+  },
+  {
+   "name": "DGManga",
+   "lang": "uk",
+   "url": "https://dgmanga.app",
+   "engine": "dgmanga",
+   "id": 8158890639660553015
+  },
+  {
+   "name": "MangaDex",
+   "lang": "uk",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "en",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "ru",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "de",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "pl",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "it",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "fr",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "es",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "es-419",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "pt-BR",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "id",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "tr",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "ar",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "vi",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "th",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "ko",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "MangaDex",
+   "lang": "zh-Hans",
+   "url": "https://mangadex.org",
+   "engine": "mangadex",
+   "urls": {
+    "api": "https://api.mangadex.org",
+    "images": "https://uploads.mangadex.org"
+   }
+  },
+  {
+   "name": "Hive Scans",
+   "lang": "en",
+   "url": "https://hivetoons.org",
+   "engine": "iken",
+   "id": 6311653253665366075
+  },
+  {
+   "name": "Manhua Plus",
+   "lang": "en",
+   "url": "https://manhuaplus.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Bun Manga",
+   "lang": "en",
+   "url": "https://bunmanga.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Kissmanga.in",
+   "lang": "en",
+   "url": "https://kissmanga.in",
+   "engine": "madara"
+  },
+  {
+   "name": "Lagoon Scans",
+   "lang": "en",
+   "url": "https://lagoonscans.net",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "YakshaComics",
+   "lang": "en",
+   "url": "https://yakshacomics.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Ragnarok Scanlation",
+   "lang": "es",
+   "url": "https://ragnarokscanlation.org",
+   "engine": "madara",
+   "id": 1348827658894665970
+  },
+  {
+   "name": "House Of Otakus",
+   "lang": "es",
+   "url": "https://houseofotakusv2.xyz",
+   "engine": "madara"
+  },
+  {
+   "name": "Monopoly Scan",
+   "lang": "es",
+   "url": "https://monopolymanhua.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Hades no Fansub",
+   "lang": "es",
+   "url": "https://lectorhades.latamtoon.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Inventario Oculto",
+   "lang": "es",
+   "url": "https://inventariooculto.com",
+   "engine": "madara"
+  },
+  {
+   "name": "NekoScans",
+   "lang": "es",
+   "url": "https://nekoproject.org",
+   "engine": "mangathemesia",
+   "id": 8396340084333456288
+  },
+  {
+   "name": "RichtoScan",
+   "lang": "es",
+   "url": "https://r1.richtoon.top",
+   "engine": "madara"
+  },
+  {
+   "name": "Rakuen Translations",
+   "lang": "es",
+   "url": "https://rakuentranslations.com",
+   "engine": "mangathemesia",
+   "id": 1527666187989988991
+  },
+  {
+   "name": "Marmota",
+   "lang": "es",
+   "url": "https://marmota.me",
+   "engine": "madara"
+  },
+  {
+   "name": "Kazoku Den",
+   "lang": "es",
+   "url": "https://www.kazokuden.com",
+   "engine": "madara"
+  },
+  {
+   "name": "UnderTranslations",
+   "lang": "es",
+   "url": "https://undertranslations.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Tsundoku Traduções",
+   "lang": "pt-BR",
+   "url": "https://tsundoku.com.br",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Arthur Scan",
+   "lang": "pt-BR",
+   "url": "https://arthurscan.xyz",
+   "engine": "madara"
+  },
+  {
+   "name": "Nebulosa Scan",
+   "lang": "pt-BR",
+   "url": "https://nebulosascan.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Sushi-Scan",
+   "lang": "fr",
+   "url": "https://sushiscan.net",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Lelmanga",
+   "lang": "fr",
+   "url": "https://www.lelmanga.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Pantheon Scan",
+   "lang": "fr",
+   "url": "https://pantheon-scan.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Manga-Scantrad",
+   "lang": "fr",
+   "url": "https://manga-scantrad.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Noromax",
+   "lang": "id",
+   "url": "https://noromax02.my.id",
+   "engine": "mangathemesia",
+   "id": 2636071300407720294
+  },
+  {
+   "name": "Manhwa List",
+   "lang": "id",
+   "url": "https://m1.manhwalist.my.id",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Rosyscans",
+   "lang": "id",
+   "url": "https://rosyscans.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Shinobi Scans",
+   "lang": "it",
+   "url": "https://shinobiscans.com",
+   "engine": "madara"
+  },
+  {
+   "name": "AnimeShinigami",
+   "lang": "it",
+   "url": "https://www.animeshinigami.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Türkçe Manga Oku",
+   "lang": "tr",
+   "url": "https://trmangaoku.com",
+   "engine": "madara"
+  },
+  {
+   "name": "MangaWOW",
+   "lang": "tr",
+   "url": "https://mangawow.org",
+   "engine": "madara"
+  },
+  {
+   "name": "Rüya Manga",
+   "lang": "tr",
+   "url": "https://www.ruyamanga2.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Tortuga Ceviri",
+   "lang": "tr",
+   "url": "https://tortugaceviri.com",
+   "engine": "madara",
+   "id": 1479830960881750685
+  },
+  {
+   "name": "Tarot Scans",
+   "lang": "tr",
+   "url": "https://www.tarotscans.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Koreli Scans",
+   "lang": "tr",
+   "url": "https://www.nabicix.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Serein Scan",
+   "lang": "tr",
+   "url": "https://sereinscan.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Amanga Planet",
+   "lang": "tr",
+   "url": "https://www.amangaplanet.com.tr",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "3asq",
+   "lang": "ar",
+   "url": "https://3asq.online",
+   "engine": "madara",
+   "id": 1073624495230267708
+  },
+  {
+   "name": "Niji Translations",
+   "lang": "ar",
+   "url": "https://niji-translations.com",
+   "engine": "madara"
+  },
+  {
+   "name": "Manga-Neko",
+   "lang": "th",
+   "url": "https://manga-neko.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Go Manga",
+   "lang": "th",
+   "url": "https://www.go-manga.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "MangaKimi",
+   "lang": "th",
+   "url": "https://www.mangakimi.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Tanuki-Manga",
+   "lang": "th",
+   "url": "https://www.tanuki-manga.net",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Mangastep",
+   "lang": "th",
+   "url": "https://mangastep.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Flash-Manga",
+   "lang": "th",
+   "url": "https://www.flash-manga.net",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "ToomTam-Manga",
+   "lang": "th",
+   "url": "https://toomtam-manga.com",
+   "engine": "mangathemesia"
+  },
+  {
+   "name": "Kmansin09",
+   "lang": "ja",
+   "url": "https://kmansin09.top",
+   "engine": "madara"
   }
  ]
 }
